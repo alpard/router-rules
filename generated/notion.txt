@@ -20,5 +20,6 @@ notionusercontent.com
 prod-files-secure.s3.us-west-2.amazonaws.com
 prodregistryv2.org
 secure.notion-static.com
+strava.com
 www.notion.com
 www.notion.so

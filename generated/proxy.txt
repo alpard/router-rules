@@ -84,6 +84,7 @@ prod-files-secure.s3.us-west-2.amazonaws.com
 prodregistryv2.org
 secure.notion-static.com
 static.whatsapp.net
+strava.com
 stripe.com
 support.xerox.com
 t.me
