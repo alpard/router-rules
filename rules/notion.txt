@@ -22,3 +22,4 @@ prodregistryv2.org
 secure.notion-static.com
 www.notion.com
 www.notion.so
+strava.com
