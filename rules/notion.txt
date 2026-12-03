@@ -23,3 +23,8 @@ secure.notion-static.com
 www.notion.com
 www.notion.so
 strava.com
+github.com
+githubusercontent.com
+githubassets.com
+github.io
+ghcr.io
