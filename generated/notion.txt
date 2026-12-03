@@ -5,6 +5,11 @@ calendar.notion.so
 featureassets.org
 file.notion.com
 file.notion.so
+ghcr.io
+github.com
+github.io
+githubassets.com
+githubusercontent.com
 http-inputs-notion.splunkcloud.com
 identity.notion.com
 identity.notion.so

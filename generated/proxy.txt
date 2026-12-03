@@ -43,6 +43,11 @@ files.stripe.com
 gemini.google.com
 generativelanguage.googleapis.com
 ggpht.com
+ghcr.io
+github.com
+github.io
+githubassets.com
+githubusercontent.com
 googleusercontent.com
 googlevideo.com
 gov.kz
