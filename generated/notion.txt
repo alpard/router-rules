@@ -5,6 +5,7 @@ calendar.notion.so
 featureassets.org
 file.notion.com
 file.notion.so
+fsdn.com
 ghcr.io
 github.com
 github.io
@@ -25,6 +26,9 @@ notionusercontent.com
 prod-files-secure.s3.us-west-2.amazonaws.com
 prodregistryv2.org
 secure.notion-static.com
+sf.net
+sourceforge.io
+sourceforge.net
 strava.com
 www.notion.com
 www.notion.so

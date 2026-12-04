@@ -40,6 +40,7 @@ file.notion.com
 file.notion.so
 files.oaiusercontent.com
 files.stripe.com
+fsdn.com
 gemini.google.com
 generativelanguage.googleapis.com
 ggpht.com
@@ -88,6 +89,9 @@ pki.gov.kz
 prod-files-secure.s3.us-west-2.amazonaws.com
 prodregistryv2.org
 secure.notion-static.com
+sf.net
+sourceforge.io
+sourceforge.net
 static.whatsapp.net
 strava.com
 stripe.com
