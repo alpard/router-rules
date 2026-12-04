@@ -28,3 +28,7 @@ githubusercontent.com
 githubassets.com
 github.io
 ghcr.io
+sourceforge.net
+sourceforge.io
+sf.net
+fsdn.com
